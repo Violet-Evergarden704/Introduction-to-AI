@@ -40,3 +40,4 @@ Uncertain outcomes controlled **by chance**, not an adversary.
 ![1763608852586](image/lec6/1763608852586.png)
 We can't always use min nodes cuz the opposite is not playing optimally.
 Use chance nodes to replace.
+
