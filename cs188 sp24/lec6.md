@@ -1,8 +1,8 @@
 # Lec6: Alpha-Beta Pruning, Expectimax and Monte Carlo Tree Search
 ## Alpha-Beta Pruning
 ![1762391377709](image/lec6/1762391377709.png)
-Just choose an $\alpha$ and we could prune n's children at certain conditions.
-Pruning the children of MAX is semmetric, just use $\beta$ be the best value MIN can get.
+Just choose an $\alpha$ and we could prune $n$'s children at certain conditions.
+Pruning the children of MAX is symmetric, just use $\beta$ be the best value MIN can get.
 
 If we see a good enough value first, we might prune very fast.
 If not, we might have to open up all its children.
@@ -40,4 +40,13 @@ Uncertain outcomes controlled **by chance**, not an adversary.
 ![1763608852586](image/lec6/1763608852586.png)
 We can't always use min nodes cuz the opposite is not playing optimally.
 Use chance nodes to replace.
+The chance nodes do not choose the worst outcome, but an average outcome weighted by probability.
+That is, min node computes min utility value of its children, chance node computes **expected utility value** of its children.
 
+Minimax is simply a special case of expectimax.
+Minimizer nodes are simply chance nodes that assign a probability of 1 to their lowest-value child and probability 0 to all other children.
+
+![1766626483890](image/lec6/1766626483890.png)
+Need to mention that expectimax trees cannot be pruned using alpha-beta pruning.
+
+## Mixed Layer Types
