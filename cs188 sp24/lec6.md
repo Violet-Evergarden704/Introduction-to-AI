@@ -46,7 +46,5 @@ That is, min node computes min utility value of its children, chance node comput
 Minimax is simply a special case of expectimax.
 Minimizer nodes are simply chance nodes that assign a probability of 1 to their lowest-value child and probability 0 to all other children.
 
-![1766626483890](image/lec6/1766626483890.png)
-Need to mention that expectimax trees cannot be pruned using alpha-beta pruning.
+![1769010340076](image/lec6/1769010340076.png)
 
-## Mixed Layer Types
